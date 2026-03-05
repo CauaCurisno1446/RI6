@@ -1,2 +1,5 @@
-# RI6
-Repositório dedicado à entrega da RI6 da matéria de POO
+# Entrega  — *RI 6*
+
+> Professor: *Gerson da Penha* <br>
+> Aluno: *Cauã Cursino* <br>
+> Turma: 3° ADS
